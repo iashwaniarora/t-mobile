@@ -1,0 +1,53 @@
+splitwise:
+  consumer_key: "RvWexKc4UYQl8DDxe5HMS0WvrULBv4l7GpjQhYv8"
+  consumer_secret: "y1pLLNWOvMdCezoLyfWMGQSr51SUfaFaBw1h6pxI"
+  group_id: 7537830
+  post_equipment: false  # Set to true to post equipment credit reverse entries
+
+# 10 lines from the bill. Fill in real names/emails.
+# 3 couples (spouse_of links to partner), 4 singles, 1 payer (you).
+members:
+  - name: "Ashwani Arora"
+    phone: "720-532-6589"
+    splitwise_email: "iashwaniarora@gmail.com"
+    is_payer: true
+
+  - name: "Sangya khanna"
+    phone: "949-432-6589"
+    spouse_of: "Ashwani Arora"
+
+
+  - name: "Sameer"
+    phone: "404-960-6404"
+    splitwise_email: "sameerchaturvedi22@gmail.com"
+
+  - name: "Mano"
+    phone: "484-475-4476"
+    spouse_of: "Sameer"
+
+
+  - name: "Nishant"
+    phone: "404-992-4507"
+    splitwise_email: "nishantmittal1989@gmail.com"
+  
+  - name: "Ravneet"
+    phone: "919-717-7273"
+    splitwise_email: "persond@example.com"
+    spouse_of: "Nishant"
+
+
+  - name: "Santhana"
+    phone: "404-512-3347"
+    splitwise_email: "sanoonline@gmail.com"
+
+  - name: "rahuldubey0"
+    phone: "971-344-7971"
+    splitwise_email: "rahuldubey0@gmail.com"
+
+  - name: "Prakhar"
+    phone: "678-697-8784"
+    splitwise_email: "prakhar302@gmail.com"
+
+  - name: "vaibhav chopra"
+    phone: "614-943-9473"
+    splitwise_email: "vaibhav8921@gmail.com"

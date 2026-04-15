@@ -1,0 +1,83 @@
+{
+  "billing_month": "2025-10",
+  "billing_period": "Oct 2025",
+  "processed_at": "2026-04-14T18:42:14.322930",
+  "posted_to_splitwise": true,
+  "totals": {
+    "plans": 218.75,
+    "services": 12.36,
+    "onetime_charges": 0.0,
+    "shared": 231.11,
+    "equipment": -12.510000000000002,
+    "grand_total": 218.60000000000002
+  },
+  "equipment_per_line": {
+    "4049606404": 0.62,
+    "7205326589": -13.13
+  },
+  "splits": [
+    {
+      "name": "Ashwani Arora",
+      "email": "iashwaniarora@gmail.com",
+      "lines": 2,
+      "shared_charge": 46.22,
+      "equipment_charge": -13.13,
+      "total": 59.35,
+      "is_payer": true
+    },
+    {
+      "name": "Sameer",
+      "email": "sameerchaturvedi22@gmail.com",
+      "lines": 2,
+      "shared_charge": 46.22,
+      "equipment_charge": 0.62,
+      "total": 45.6,
+      "is_payer": false
+    },
+    {
+      "name": "Nishant",
+      "email": "nishantmittal1989@gmail.com",
+      "lines": 2,
+      "shared_charge": 46.22,
+      "equipment_charge": 0.0,
+      "total": 46.22,
+      "is_payer": false
+    },
+    {
+      "name": "Santhana",
+      "email": "sanoonline@gmail.com",
+      "lines": 1,
+      "shared_charge": 23.11,
+      "equipment_charge": 0.0,
+      "total": 23.11,
+      "is_payer": false
+    },
+    {
+      "name": "rahuldubey0",
+      "email": "rahuldubey0@gmail.com",
+      "lines": 1,
+      "shared_charge": 23.11,
+      "equipment_charge": 0.0,
+      "total": 23.11,
+      "is_payer": false
+    },
+    {
+      "name": "Prakhar",
+      "email": "prakhar302@gmail.com",
+      "lines": 1,
+      "shared_charge": 23.11,
+      "equipment_charge": 0.0,
+      "total": 23.11,
+      "is_payer": false
+    },
+    {
+      "name": "vaibhav chopra",
+      "email": "vaibhav8921@gmail.com",
+      "lines": 1,
+      "shared_charge": 23.11,
+      "equipment_charge": 0.0,
+      "total": 23.11,
+      "is_payer": false
+    }
+  ]
+}

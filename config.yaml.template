@@ -1,0 +1,60 @@
+splitwise:
+  consumer_key: "YOUR_CONSUMER_KEY"
+  consumer_secret: "YOUR_CONSUMER_SECRET"
+  group_id: 0  # Your Splitwise group ID (find it in the group URL)
+  post_equipment: false  # Set to true to post equipment credit reverse entries
+
+# Map every phone line on the T-Mobile plan to a person.
+# - Members with `splitwise_email` are billed on Splitwise (7 people).
+# - Members with `spouse_of` have their charges rolled into their spouse's share.
+# - Exactly one member should have `is_payer: true` (you).
+# - If you have multiple lines, add extra lines with `spouse_of` pointing to yourself.
+#
+# Phone numbers from your bill:
+#   (404) 512-3347, (404) 960-6404, (678) 697-8784, (720) 532-6589,
+#   (404) 992-4507, (971) 344-7971, (614) 943-9473, (919) 717-7273,
+#   (949) 432-6589, (484) 475-4476
+members:
+  - name: "Ashwani Arora"
+    phone: "720-532-6589"
+    splitwise_email: "ashwani@example.com"
+    is_payer: true
+
+  - name: "Ashwani Line 2"
+    phone: "949-432-6589"
+    spouse_of: "Ashwani Arora"
+
+  # --- 3 couples (fill in names, emails, phone numbers) ---
+  - name: "Person B"
+    phone: "404-960-6404"
+    splitwise_email: "personb@example.com"
+
+  - name: "Person B Spouse"
+    phone: "678-697-8784"
+    spouse_of: "Person B"
+
+  - name: "Person C"
+    phone: "404-992-4507"
+    splitwise_email: "personc@example.com"
+
+  - name: "Person C Spouse"
+    phone: "971-344-7971"
+    spouse_of: "Person C"
+
+  - name: "Person D"
+    phone: "614-943-9473"
+    splitwise_email: "persond@example.com"
+
+  - name: "Person D Spouse"
+    phone: "919-717-7273"
+    spouse_of: "Person D"
+
+  # --- 1 single (fill in name, email, phone) ---
+  - name: "Person E"
+    phone: "484-475-4476"
+    splitwise_email: "persone@example.com"
+
+  # NOTE: This template assigns 2 lines to you (Ashwani), 3 couples (6 lines),
+  # and 1 single = 10 lines total, 5 Splitwise members.
+  # Adjust the phone-to-person mapping to match your actual setup.
+  # If some of these are wrong, move phone numbers between members as needed.

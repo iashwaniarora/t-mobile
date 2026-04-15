@@ -1,0 +1,33 @@
+I have a Tmobile family plan where I have 10 people.
+Every month I need to divide this bill and then add to the splitswise , and I am thinking to automate it. 
+I would like to fully automate this if possible but whatever is possible and convienent.
+Part 1 Download the bill from tmobile . I am not sure if any public api is available to downloads the old bill , if not I can download and and put it in a folder.
+Part 2 
+then that bill pdf needs to be interpreted, and then calculations needs to be made.
+The bill is generataed for 10 people but needs to be put for 7 people as there spouse are also in the family so 3 people get twice so , 3 people with twice share and remaining 4 individual people.
+this is how I extract the bill
+Bill has few parts
+(a)Base charge for plan 
+(b)equipment reimbursement for different lines 
+(c)services
+(d) one time charges
+
+so we can add base plan (a) + service (c)and (d) one time charges and then divide these by 10 . When we put this on splitwise we can put 6 shares on 3 people and 4 on different.
+
+for the quipment reimbursement (b) we will need to add the reverse entry that the other person paid me .
+the equipment charges are negative, those are returned to me from t-mobile. so for my or Sangya's line equipment charges it is fine as I am the
+  payer, but for the othere, we need to add a negative entry in the logs as they got that money back, so for the spliwise also, the one entry will
+  be the shared total between 10 of us and then there will be a reverse entry for equipmen line that I need to pay that person that much because
+  I got the money back for them
+
+if the phone number is 720-532-6589 or 949-432-6589 you can ignore that entry as those are my numbers.
+if it is any other number then you can add that entry as a reverse entry to the person who paid for it.
+
+Part 3 
+Put all this on splitwise
+For every month's bill put it on 26th in splitwise. that helps me visualise which month is pending and avoids duplicates.
+the users on splitwise have names/emails but in the bill will hv the phone number associated . Note only 7 persons are present in the splitwise group and one of them is me.
+
+other things
+process these on rever chronological time like oct/2024 then nov2024 and log in the same manner
+parses all the files in the folder and then adds a log file for every year/month and push that to spliwis
